@@ -1,1 +1,145 @@
-<h2>Welcome To home Page</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo | Home</title>
+<link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+
+<!-- Tailwind+daisyUI -->
+
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+<!-- Google Fonts-Outfit -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+
+
+<!-- Font Awsome CDN -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+<style>
+
+*{
+
+    font-family: "Outfit", sans-serif;
+}
+
+</style>
+
+
+</head>
+
+<body class="min-h-screen max-w-md bg-base-200 mx-auto pt-5" >
+
+   <section class="border-b-2 border-gray-200 p-4 flex justify-between ">
+
+<div class="left flex">
+<div class=" w-[60px]"><img src="assets/logo.png" alt=""></div>
+
+
+<div class="">
+<h2 class="font-bold">$ <span id="amount">45000</span></h2>
+<p class="text-neutral/50 text-gray-400">Available Balance</p>
+</div>
+
+</div>
+
+<div class="right">
+
+
+<a href="/index.html" class="btn btn-soft"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+
+</div>
+
+   </section >
+
+
+   <section class="w-11/12 mx-auto py-6 space-y-3">
+<h2 class="text-3xl font-bold">Welcome To Pay<span class="text-primary">oo</span></h2>
+
+<p class="text-neutral/50 text-gray-400">Enjoy easy and convenient financial services with us. Cashout charge is low and </p>
+
+
+<div class="button grid grid-cols-3 gap-3 mt-8">
+
+<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<img src="assets/opt-1.png" alt="">
+
+<p>Add Money</p>
+</button>
+
+<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<img src="assets/opt-2.png" alt="">
+
+<p>Cashouty</p>
+</button>
+
+<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<img src="assets/opt-3.png" alt="">
+
+<p>Transfer Money</p>
+</button>
+
+<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<img src="assets/opt-4.png" alt="">
+
+<p>Get Bonus</p>
+</button>
+<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<img src="assets/opt-5.png" alt="">
+
+<p>Pay Bill</p>
+</button>
+<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<img src="assets/opt-6.png" alt="">
+
+<p>Transactionsy</p>
+</button>
+
+</div>
+   </section>
+
+
+   <section id="cashOut" class="w-11/12 mx-auto py-5">
+<h2 class="text-xl font-bold">Cash Out</h2>
+
+<div class="form pt-10  mx-auto w-11/12 ">
+
+<fieldset class="fieldset bg-base-200 border-base-300 rounded-box  border p-4">
+  
+
+  <label class="label font-semibold text-[#080808]">Amount</label>
+  <input id="cash-out-Amount" maxlength="11" minlength="11" type="number" class="input rounded-full w-full" placeholder="Enter amount to withdraw" value="01734521901" />
+
+  <br>
+<label class="label font-semibold text-[#080808]">Agent Number</label>
+  <input id="agent-num" maxlength="11" minlength="11" type="text" class="input rounded-full w-full" placeholder="Enter 11 digit number" value="01734521901" />
+
+<br>
+  <label class="label font-semibold text-[#080808]">4 Digit Pin</label>
+  <input id="login-pin" maxlength="4" minlength="4" type="password" class="input rounded-full w-full" placeholder="Enter 4 Digit Pin" />
+
+  <button id="btn-withdraw" class="btn btn-primary mt-4 rounded-full">Withdraw Money</button>
+</fieldset>
+
+
+
+    </div>
+
+
+
+
+
+
+   </section>
+
+
+    <script src="js/login.js"></script>
+    
+</body>
+</html>
