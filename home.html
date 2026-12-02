@@ -36,7 +36,7 @@
 
 <body class="min-h-screen max-w-md bg-base-200 mx-auto pt-5" >
 
-   <section class="border-b-2 border-gray-200 p-4 flex justify-between ">
+   <section class="border-b-2 border-gray-200 p-4 flex justify-between sticky top-0 z-10 bg-white">
 
 <div class="left flex">
 <div class=" w-[60px]"><img src="assets/logo.png" alt=""></div>
@@ -67,25 +67,25 @@
 
 <div class="button grid grid-cols-3 gap-3 mt-8">
 
-<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<button onclick="showOnly('add-money')" class="btn btn-primary btn-soft h-full flex-col py-4">
 <img src="assets/opt-1.png" alt="">
 
 <p>Add Money</p>
 </button>
 
-<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<button onclick="showOnly('cashOut')" class="btn btn-primary btn-soft h-full flex-col py-4">
 <img src="assets/opt-2.png" alt="">
 
-<p>Cashouty</p>
+<p>Cashout</p>
 </button>
 
-<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<button onclick="showOnly('send-money')" class="btn btn-primary btn-soft h-full flex-col py-4">
 <img src="assets/opt-3.png" alt="">
 
 <p>Transfer Money</p>
 </button>
 
-<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<button onclick="showOnly('get-bonus')" class="btn btn-primary btn-soft h-full flex-col py-4">
 <img src="assets/opt-4.png" alt="">
 
 <p>Get Bonus</p>
@@ -105,7 +105,49 @@
    </section>
 
 
-   <section id="cashOut" class="w-11/12 mx-auto py-5">
+
+   <!-- Add Money Section -->
+<section id="add-money" class="w-11/12 mx-auto py-5 hidden" >
+
+<h2 class="text-xl font-bold">Add Money</h2>
+
+  <div class="form pt-10  mx-auto w-11/12 ">
+
+<fieldset class="fieldset bg-base-200 border-base-300 rounded-box  border p-4">
+   <label class="label font-semibold text-[#080808]">Select To Pay</label>
+<select id="add-bank" class="select select-ghost rounded-full w-full  border-gray-300 border-[1px solid bg-gray-400] text-gray-400 ">
+  <option disabled selected>Select a bank</option>
+  <option value="DBBL">DBBL</option>
+  <option value="IBBL">IBBL</option>
+  <option value="CITY">CITY BANK</option>
+</select>
+<br>
+
+  <label class="label font-semibold text-[#080808]">Bank Account Number</label>
+  <input id="bank-account" maxlength="11" minlength="11" type="number" class="input rounded-full w-full" placeholder="Enter 11 digit account number" value="" />
+
+  <br>
+<label class="label font-semibold text-[#080808]">Amount to Add</label>
+  <input id="add-amount" maxlength="11" minlength="11" type="text" class="input rounded-full w-full" placeholder="Add Amount to withdraw" value="" />
+
+<br>
+  <label class="label font-semibold text-[#080808]">Pin Number</label>
+  <input id="Add-pin" maxlength="4" minlength="4" type="password" class="input rounded-full w-full" placeholder="Enter 4 Digit Pin" />
+
+  <button id="btn-add" class="btn btn-primary mt-4 rounded-full">Add Money</button>
+</fieldset>
+
+
+
+    </div>
+
+
+
+</section>
+
+
+<!-- Cashout Section -->
+   <section id="cashOut" class="w-11/12 mx-auto py-5  hidden">
 <h2 class="text-xl font-bold">Cash Out</h2>
 
 <div class="form pt-10  mx-auto w-11/12 ">
@@ -114,7 +156,7 @@
   
 
   <label class="label font-semibold text-[#080808]">Amount</label>
-  <input id="cash-out-Amount" maxlength="11" minlength="11" type="number" class="input rounded-full w-full" placeholder="Enter amount to withdraw" value="01734521901" />
+  <input id="cash-out-Amount" maxlength="11" minlength="11" type="number" class="input rounded-full w-full" placeholder="Enter amount to withdraw" value="" />
 
   <br>
 <label class="label font-semibold text-[#080808]">Agent Number</label>
@@ -130,16 +172,69 @@
 
 
     </div>
+   </section>
+
+<!-- Transfer Money Section -->
+
+   <section id="send-money" class="w-11/12 mx-auto py-5 hidden  ">
+<h2 class="text-xl font-bold">Transfer Money</h2>
+
+<div class="form pt-10  mx-auto w-11/12 ">
+
+<fieldset class="fieldset bg-base-200 border-base-300 rounded-box  border p-4">
+  
+<label class="label font-semibold text-[#080808]">User Account Number</label>
+  <input id="acco-num" maxlength="11" minlength="11" type="text" class="input rounded-full w-full" placeholder="Enter 11 digit number" value="01734521901" />
+
+<br>
+
+  <label class="label font-semibold text-[#080808]">Amount</label>
+  <input id="transfer-Amount" maxlength="11" minlength="11" type="number" class="input rounded-full w-full" placeholder="Enter amount to transfer" value="" />
 
 
 
+<br>
+  <label class="label font-semibold text-[#080808]">Pin Number</label>
+  <input id="transfer-pin" maxlength="4" minlength="4" type="password" class="input rounded-full w-full" placeholder="Enter 4 Digit Pin" />
+
+  <button id="btn-transfer" class="btn btn-primary mt-4 rounded-full">Send Now</button>
+</fieldset>
 
 
 
+    </div>
    </section>
 
 
+   <!-- Get Bonus -->
+
+   <section id="get-bonus" class="w-11/12 mx-auto py-5 hidden">
+
+
+<h2 class="text-xl font-bold">Get Bonus</h2>
+
+<div class="form pt-10  mx-auto w-11/12 ">
+
+<fieldset class="fieldset bg-base-200 border-base-300 rounded-box  border p-4 ">
+  
+<label class="label font-semibold text-[#080808]">Enter Bonus Coupon</label>
+  <input id="cupon-num" maxlength="11" minlength="11" type="text" class="input rounded-full w-full" placeholder="Enter your coupon" value="" />
+
+
+    <button id="btn-bonus" class="btn btn-primary mt-4 rounded-full mb-[150px]">Get Bonus</button>
+
+
+</fieldset>
+</div>
+
+   </section>
+
+<script src="js/machine.js"></script>
     <script src="js/login.js"></script>
+    <script src="js/addMoney.js"></script>
+    <script src="js/cashout.js"></script>
+    <script src="js/transfer.js"></script>
+    <script src="js/cupon.js"></script>
     
 </body>
 </html>
