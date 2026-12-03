@@ -18,7 +18,7 @@ console.log(storePin)
 if(storePhone=='01734521901'&& storePin=='2345'){
 
 alert("Login Successful")
-window.location.assign('/home.html');
+window.location.href = '/home.html';
 
 }
 else{
