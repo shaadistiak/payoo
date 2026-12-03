@@ -25,7 +25,7 @@ return Number(balance);
 
 }
 
-function setBalance(id){
+function setBalance(value){
 
 const balanceElement =document.getElementById('amount')
 
@@ -44,10 +44,16 @@ const transfer =document.getElementById('send-money')
 
 const bonus =document.getElementById('get-bonus')
 
+const PayBill =document.getElementById('pay-bill')
+
+const History =document.getElementById('history-container')
+
 addMoney.classList.add('hidden')
 cashOut.classList.add('hidden')
 transfer.classList.add('hidden')
 bonus.classList.add('hidden')
+PayBill.classList.add('hidden')
+History.classList.add('hidden')
 
 const selected =document.getElementById(id)
 selected.classList.remove('hidden')

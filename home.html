@@ -90,12 +90,12 @@
 
 <p>Get Bonus</p>
 </button>
-<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<button onclick="showOnly('pay-bill')" class="btn btn-primary btn-soft h-full flex-col py-4">
 <img src="assets/opt-5.png" alt="">
 
 <p>Pay Bill</p>
 </button>
-<button class="btn btn-primary btn-soft h-full flex-col py-4">
+<button onclick="showOnly('history-container')" class="btn btn-primary btn-soft h-full flex-col py-4">
 <img src="assets/opt-6.png" alt="">
 
 <p>Transactionsy</p>
@@ -229,12 +229,77 @@
 
    </section>
 
+<!-- Pay Bill Section -->
+
+<section id="pay-bill" class="w-11/12 mx-auto py-5 hidden" >
+
+<h2 class="text-xl font-bold">Pay Bill</h2>
+
+  <div class="form pt-10  mx-auto w-11/12 ">
+
+<fieldset class="fieldset bg-base-200 border-base-300 rounded-box  border p-4">
+   <label class="label font-semibold text-[#080808]">Select To Pay</label>
+<select id="add-bill" class="select select-ghost rounded-full w-full  border-gray-300 border-[1px solid bg-gray-400] text-gray-400 ">
+  <option disabled selected>Select bill</option>
+  <option value="Gas Bill">Gas Bill</option>
+  <option value="Electricity Bill">Electricity Bill</option>
+  <option value="Internet Bill">Internet Bill</option>
+</select>
+<br>
+
+  <label class="label font-semibold text-[#080808]">Biller Account Number</label>
+  <input id="bill-account" maxlength="11" minlength="11" type="number" class="input rounded-full w-full" placeholder="Enter account number" value="01734521901" />
+
+  <br>
+<label class="label font-semibold text-[#080808]">Amount to Pay</label>
+  <input id="bill-amount" maxlength="11" minlength="11" type="text" class="input rounded-full w-full" placeholder="Add Amount to Pay" value="" />
+
+<br>
+  <label class="label font-semibold text-[#080808]">Pin Number</label>
+  <input id="bill-pin" maxlength="4" minlength="4" type="password" class="input rounded-full w-full" placeholder="Enter 4 Digit Pin" />
+
+  <button id="btn-bill" class="btn btn-primary mt-4 rounded-full">Pay Now</button>
+</fieldset>
+
+
+
+    </div>
+
+
+
+</section>
+
+
+<!-- Transcaction History Section -->
+
+<section id="history-container" class="w-11/12 mx-auto py-5 hidden" >
+
+<div id="history" class="">
+
+<h2 class="text-xl font-bold">Transaction History</h2>
+
+
+
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
 <script src="js/machine.js"></script>
     <script src="js/login.js"></script>
     <script src="js/addMoney.js"></script>
     <script src="js/cashout.js"></script>
     <script src="js/transfer.js"></script>
     <script src="js/cupon.js"></script>
+    <script src="js/payBill.js"></script>
     
 </body>
 </html>

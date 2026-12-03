@@ -31,6 +31,34 @@ document.getElementById('btn-withdraw').addEventListener('click', function(){
 
         alert("Cashout Successful");
 
+
+const history =document.getElementById('history')
+
+const newHistory =document.createElement('div')
+
+newHistory.innerHTML =`
+
+<div class="history-card p-5 bg-base-100 flex items-center gap-4">
+
+
+
+        <img src="assets/opt-5.png" alt="Wallet" class="w-12 h-12 p-2">
+
+        <div>
+            <h3 class="font-bold">Bank Withdraw</h3>
+            <p class="text-sm text-gray-500">Cashout successfull</p>
+            <p class="text-xs text-gray-400">Cash out ${OutAmount} on 
+            ${new Date()}</p>
+        </div>
+
+
+</div>
+
+`;
+
+history.appendChild(newHistory);
+
+
     }
     else{
         alert("Invalid Pin");
